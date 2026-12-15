@@ -1,61 +1,73 @@
 {
-    "version": "1.0.0",
-    "discord": {
-        "clientId": "385581240906022916",
-        "smallImageText": "Launcher 74",
-        "smallImageKey": "seal-circle"
+  "version": "1.0.0",
+  "discord": {
+    "clientId": "385581240906022916",
+    "smallImageText": "Launcher 74",
+    "smallImageKey": "seal-circle"
+  },
+  "servers": [
+    {
+      "id": "evento-1",
+      "name": "Evento 1",
+      "description": "Instancia principal para Evento 1.",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "127.0.0.1:25565",
+      "minecraftVersion": "1.20.1",
+      "discord": {
+        "shortId": "Evento 1",
+        "largeImageText": "Evento 1 - Launcher 74",
+        "largeImageKey": "seal-circle"
+      },
+      "mainServer": true,
+      "autoconnect": false,
+      "modules": []
     },
-    "servers": [
+    {
+      "id": "evento-2",
+      "name": "Evento 2",
+      "description": "Instancia para Evento 2.",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "127.0.0.1:25566",
+      "minecraftVersion": "1.20.1",
+      "discord": {
+        "shortId": "Evento 2",
+        "largeImageText": "Evento 2 - Launcher 74",
+        "largeImageKey": "seal-circle"
+      },
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": []
+    },
+    {
+      "id": "test",
+      "name": "Test",
+      "description": "Instancia de pruebas y testeo.",
+      "icon": "",
+      "version": "1.0.0",
+      "address": "127.0.0.1:25567",
+      "minecraftVersion": "1.20.1",
+      "discord": {
+        "shortId": "Test",
+        "largeImageText": "Test - Launcher 74",
+        "largeImageKey": "seal-circle"
+      },
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": [
         {
-            "id": "evento-1",
-            "name": "Evento 1",
-            "description": "Instancia principal para Evento 1.",
-            "icon": "",
-            "version": "1.0.0",
-            "address": "127.0.0.1:25565",
-            "minecraftVersion": "1.20.1",
-            "discord": {
-                "shortId": "Evento 1",
-                "largeImageText": "Evento 1 - Launcher 74",
-                "largeImageKey": "seal-circle"
-            },
-            "mainServer": true,
-            "autoconnect": false,
-            "modules": []
-        },
-        {
-            "id": "evento-2",
-            "name": "Evento 2",
-            "description": "Instancia para Evento 2.",
-            "icon": "",
-            "version": "1.0.0",
-            "address": "127.0.0.1:25566",
-            "minecraftVersion": "1.20.1",
-            "discord": {
-                "shortId": "Evento 2",
-                "largeImageText": "Evento 2 - Launcher 74",
-                "largeImageKey": "seal-circle"
-            },
-            "mainServer": false,
-            "autoconnect": false,
-            "modules": []
-        },
-        {
-            "id": "test",
-            "name": "Test",
-            "description": "Instancia de pruebas y testeo.",
-            "icon": "",
-            "version": "1.0.0",
-            "address": "127.0.0.1:25567",
-            "minecraftVersion": "1.20.1",
-            "discord": {
-                "shortId": "Test",
-                "largeImageText": "Test - Launcher 74",
-                "largeImageKey": "seal-circle"
-            },
-            "mainServer": false,
-            "autoconnect": false,
-            "modules": []
+          "id": "net.minecraftforge:forge:1.20.1-47.2.0",
+          "name": "Minecraft Forge",
+          "type": "ForgeHosted",
+          "artifact": {
+            "size": 0,
+            "MD5": "PEGA_AQUI_EL_MD5_DEL_INSTALLER_O_LOADER",
+            "url": "PEGA_AQUI_LA_URL_DIRECTA_DEL_LOADER"
+          },
+          "subModules": []
         }
-    ]
+      ]
+    }
+  ]
 }

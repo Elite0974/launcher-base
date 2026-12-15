@@ -7,11 +7,9 @@ const serversRootDir = path.join(repoDir, "servers");
 const baseFile = path.join(repoDir, "distribution.base.json");
 const outFile = path.join(repoDir, "distribution.json");
 
-// Cambiá esta URL base por la ruta raw donde subas las carpetas servers/
 const rawBaseUrl =
   "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist";
 
-// Valores por defecto cuando se detecta una carpeta nueva en servers/
 const DEFAULT_MC_VERSION = "1.20.1";
 const DEFAULT_SERVER_VERSION = "1.0.0";
 const DEFAULT_ADDRESS = "localhost:25565";
@@ -193,4 +191,3 @@ main().catch((err) => {
   console.error(err);
   process.exit(1);
 });
-
