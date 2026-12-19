@@ -159,6 +159,8 @@ title = "Error desconocido al iniciar sesión"
 desc = "Ocurrió un error desconocido. Revisá la consola para más detalles."
 
 [js.landing.launch]
+play = "JUGAR"
+running = "EJECUTANDO"
 pleaseWait = "Por favor, espera..."
 failureTitle = "Error al iniciar"
 failureText = "Revisá la consola (CTRL + Shift + i) para más detalles."

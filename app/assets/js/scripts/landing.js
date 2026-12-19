@@ -90,7 +90,21 @@ function setDownloadPercentage(percent){
  * @param {boolean} val True to enable, false to disable.
  */
 function setLaunchEnabled(val){
-    document.getElementById('launch_button').disabled = !val
+    // Never re-enable while a game is running, so it can't be started twice.
+    document.getElementById('launch_button').disabled = !val || gameRunning
+}
+
+let gameRunning = false
+
+/**
+ * Turn the launch button into a disabled "running" label while the game is open.
+ * 
+ * @param {boolean} running Whether the game is running.
+ */
+function setGameRunning(running){
+    gameRunning = running
+    document.getElementById('launch_button').innerHTML = Lang.queryJS(running ? 'landing.launch.running' : 'landing.launch.play')
+    setLaunchEnabled(true)
 }
 
 // Bind launch button
@@ -358,6 +372,36 @@ const GAME_JOINED_REGEX = /\[.+\]: Sound engine started/
 const GAME_LAUNCH_REGEX = /^\[.+\]: (?:MinecraftForge .+ Initialized|ModLauncher .+ starting: .+|Loading Minecraft .+ with Fabric Loader .+)$/
 const MIN_LINGER = 5000
 
+/**
+ * Hide the launcher once the game is on screen and bring it back when the game exits.
+ * The window is hidden rather than closed so the process stays alive to reopen it.
+ *
+ * @param {ChildProcess} gameProcess The running Minecraft process.
+ */
+function hideLauncherWhilePlaying(gameProcess){
+    const launcherWindow = remote.getCurrentWindow()
+    const video = document.getElementById('bgVideo')
+
+    const onGameOutput = (data) => {
+        // Printed by every loader once the game window is up.
+        if(GAME_JOINED_REGEX.test(data)){
+            gameProcess.stdout.removeListener('data', onGameOutput)
+            video?.pause()
+            launcherWindow.hide()
+        }
+    }
+    gameProcess.stdout.on('data', onGameOutput)
+    setGameRunning(true)
+
+    gameProcess.on('close', () => {
+        setGameRunning(false)
+        toggleLaunchArea(false)
+        video?.play()
+        launcherWindow.show()
+        launcherWindow.focus()
+    })
+}
+
 async function dlAsync(login = true) {
 
     // Login parameter is temporary for debug purposes. Allows testing the validation/downloads without
@@ -520,6 +564,7 @@ async function dlAsync(login = true) {
         try {
             // Build Minecraft process.
             proc = pb.build()
+            hideLauncherWhilePlaying(proc)
 
             // Bind listeners to stdout.
             proc.stdout.on('data', tempListener)
