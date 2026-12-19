@@ -11,7 +11,7 @@
       "name": "Evento 1",
       "description": "Instancia principal para Evento 1.",
       "icon": "",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "address": "127.0.0.1:25565",
       "minecraftVersion": "1.20.1",
       "discord": {
@@ -21,14 +21,223 @@
       },
       "mainServer": true,
       "autoconnect": false,
-      "modules": []
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.20.1",
+          "name": "Fabric Loader",
+          "type": "Fabric",
+          "artifact": {
+            "size": 1988880,
+            "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
+          },
+          "subModules": [
+            {
+              "id": "fabric-loader-0.20.1-1.20.1",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2922,
+                "MD5": "db2c01b8ff60ac4d001cc362c7f90306",
+                "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/fabric/fabric-loader-0.20.1-1.20.1.json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.10.1",
+              "name": "org.ow2.asm:asm:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 126151,
+                "MD5": "9cb72080438acf27f2607002e1444a7b",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.10.1",
+              "name": "org.ow2.asm:asm-analysis:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 35140,
+                "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.10.1",
+              "name": "org.ow2.asm:asm-commons:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 74840,
+                "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.10.1",
+              "name": "org.ow2.asm:asm-tree:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 51958,
+                "MD5": "62541e1dc62331408ef31317555bf4fa",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.10.1",
+              "name": "org.ow2.asm:asm-util:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 95628,
+                "MD5": "d0892ecb209867805e7d2418e5dc6c42",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+              "name": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+              "type": "Library",
+              "artifact": {
+                "size": 1551593,
+                "MD5": "5fd69fb11801c52d88a854ffe05eb839",
+                "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:intermediary:1.20.1",
+              "name": "net.fabricmc:intermediary:1.20.1",
+              "type": "Library",
+              "artifact": {
+                "size": 573365,
+                "MD5": "3f4768ac751cac3418266d1d7aa15f55",
+                "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.20.1/intermediary-1.20.1.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "modrinth:fabric-api:0.92.13-1.20.1@jar",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2137259,
+            "MD5": "3ec40966ad484e0861bd3ed95f0c1546",
+            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/yrEIcolH/fabric-api-0.92.13%2B1.20.1.jar"
+          }
+        },
+        {
+          "id": "modrinth:konkrete:1.8.1-1.20.1-fabric@jar",
+          "name": "Konkrete",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 892067,
+            "MD5": "a816ca0f5272f0e60c745f7fe6bef1d6",
+            "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/RlBGFlWp/konkrete_fabric_1.8.1_MC_1.20.1.jar"
+          }
+        },
+        {
+          "id": "modrinth:melody:1.0.4-1.20.1-1.20.4-fabric@jar",
+          "name": "Melody",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 39696,
+            "MD5": "8095b46d324586b3cf3d2f5bffe8b417",
+            "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/2o0oW8Yv/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar"
+          }
+        },
+        {
+          "id": "modrinth:fancymenu:3.11.2-1.20.1-fabric@jar",
+          "name": "FancyMenu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 38546684,
+            "MD5": "cc48497f49021280833ccffd1095092f",
+            "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/LbbGylPd/fancymenu_fabric_3.11.2_MC_1.20.1.jar"
+          }
+        },
+        {
+          "id": "modrinth:modmenu:7.2.2@jar",
+          "name": "Mod Menu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 721366,
+            "MD5": "2629511a2d3b141d9f2a24dc9685637e",
+            "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/lEkperf6/modmenu-7.2.2.jar"
+          }
+        },
+        {
+          "id": "generated.file:evento-1:config/fancymenu/assets/evento-1_bg.png",
+          "name": "config/fancymenu/assets/evento-1_bg.png",
+          "type": "File",
+          "artifact": {
+            "size": 127673,
+            "path": "config/fancymenu/assets/evento-1_bg.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/evento-1/files/config/fancymenu/assets/evento-1_bg.png",
+            "MD5": "769dd5f78ab72b664d574dacbecad238"
+          }
+        },
+        {
+          "id": "generated.file:evento-1:config/fancymenu/assets/evento-1_title.png",
+          "name": "config/fancymenu/assets/evento-1_title.png",
+          "type": "File",
+          "artifact": {
+            "size": 47317,
+            "path": "config/fancymenu/assets/evento-1_title.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/evento-1/files/config/fancymenu/assets/evento-1_title.png",
+            "MD5": "4d25d880377e55c8cb1e840b72d56409"
+          }
+        },
+        {
+          "id": "generated.file:evento-1:config/fancymenu/customizablemenus.txt",
+          "name": "config/fancymenu/customizablemenus.txt",
+          "type": "File",
+          "artifact": {
+            "size": 75,
+            "path": "config/fancymenu/customizablemenus.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/evento-1/files/config/fancymenu/customizablemenus.txt",
+            "MD5": "1940568030d6fb3e065857297862cf99"
+          }
+        },
+        {
+          "id": "generated.file:evento-1:config/fancymenu/customization/evento-1_menu.txt",
+          "name": "config/fancymenu/customization/evento-1_menu.txt",
+          "type": "File",
+          "artifact": {
+            "size": 6069,
+            "path": "config/fancymenu/customization/evento-1_menu.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/evento-1/files/config/fancymenu/customization/evento-1_menu.txt",
+            "MD5": "a90bde17193ebe36338b444a7e27e912"
+          }
+        },
+        {
+          "id": "generated.file:evento-1:config/fancymenu/options.txt",
+          "name": "config/fancymenu/options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 131,
+            "path": "config/fancymenu/options.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/evento-1/files/config/fancymenu/options.txt",
+            "MD5": "c26af27e48112c17118cf8b79ab4b6a0"
+          }
+        },
+        {
+          "id": "generated.file:evento-1:config/modmenu.json",
+          "name": "config/modmenu.json",
+          "type": "File",
+          "artifact": {
+            "size": 35,
+            "path": "config/modmenu.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/evento-1/files/config/modmenu.json",
+            "MD5": "7078d4f8376dc01d40c4563500f424da"
+          }
+        }
+      ]
     },
     {
       "id": "evento-2",
       "name": "Evento 2",
       "description": "Instancia para Evento 2.",
       "icon": "",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "address": "127.0.0.1:25566",
       "minecraftVersion": "1.20.1",
       "discord": {
@@ -38,14 +247,223 @@
       },
       "mainServer": false,
       "autoconnect": false,
-      "modules": []
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.20.1",
+          "name": "Fabric Loader",
+          "type": "Fabric",
+          "artifact": {
+            "size": 1988880,
+            "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
+          },
+          "subModules": [
+            {
+              "id": "fabric-loader-0.20.1-1.20.1",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2922,
+                "MD5": "db2c01b8ff60ac4d001cc362c7f90306",
+                "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/fabric/fabric-loader-0.20.1-1.20.1.json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.10.1",
+              "name": "org.ow2.asm:asm:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 126151,
+                "MD5": "9cb72080438acf27f2607002e1444a7b",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.10.1",
+              "name": "org.ow2.asm:asm-analysis:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 35140,
+                "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.10.1",
+              "name": "org.ow2.asm:asm-commons:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 74840,
+                "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.10.1",
+              "name": "org.ow2.asm:asm-tree:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 51958,
+                "MD5": "62541e1dc62331408ef31317555bf4fa",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.10.1",
+              "name": "org.ow2.asm:asm-util:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 95628,
+                "MD5": "d0892ecb209867805e7d2418e5dc6c42",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+              "name": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+              "type": "Library",
+              "artifact": {
+                "size": 1551593,
+                "MD5": "5fd69fb11801c52d88a854ffe05eb839",
+                "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:intermediary:1.20.1",
+              "name": "net.fabricmc:intermediary:1.20.1",
+              "type": "Library",
+              "artifact": {
+                "size": 573365,
+                "MD5": "3f4768ac751cac3418266d1d7aa15f55",
+                "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.20.1/intermediary-1.20.1.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "modrinth:fabric-api:0.92.13-1.20.1@jar",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2137259,
+            "MD5": "3ec40966ad484e0861bd3ed95f0c1546",
+            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/yrEIcolH/fabric-api-0.92.13%2B1.20.1.jar"
+          }
+        },
+        {
+          "id": "modrinth:konkrete:1.8.1-1.20.1-fabric@jar",
+          "name": "Konkrete",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 892067,
+            "MD5": "a816ca0f5272f0e60c745f7fe6bef1d6",
+            "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/RlBGFlWp/konkrete_fabric_1.8.1_MC_1.20.1.jar"
+          }
+        },
+        {
+          "id": "modrinth:melody:1.0.4-1.20.1-1.20.4-fabric@jar",
+          "name": "Melody",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 39696,
+            "MD5": "8095b46d324586b3cf3d2f5bffe8b417",
+            "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/2o0oW8Yv/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar"
+          }
+        },
+        {
+          "id": "modrinth:fancymenu:3.11.2-1.20.1-fabric@jar",
+          "name": "FancyMenu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 38546684,
+            "MD5": "cc48497f49021280833ccffd1095092f",
+            "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/LbbGylPd/fancymenu_fabric_3.11.2_MC_1.20.1.jar"
+          }
+        },
+        {
+          "id": "modrinth:modmenu:7.2.2@jar",
+          "name": "Mod Menu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 721366,
+            "MD5": "2629511a2d3b141d9f2a24dc9685637e",
+            "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/lEkperf6/modmenu-7.2.2.jar"
+          }
+        },
+        {
+          "id": "generated.file:evento-2:config/fancymenu/assets/evento-2_bg.png",
+          "name": "config/fancymenu/assets/evento-2_bg.png",
+          "type": "File",
+          "artifact": {
+            "size": 202810,
+            "path": "config/fancymenu/assets/evento-2_bg.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/evento-2/files/config/fancymenu/assets/evento-2_bg.png",
+            "MD5": "aff630bf9057e06cd639833305b8b4d0"
+          }
+        },
+        {
+          "id": "generated.file:evento-2:config/fancymenu/assets/evento-2_title.png",
+          "name": "config/fancymenu/assets/evento-2_title.png",
+          "type": "File",
+          "artifact": {
+            "size": 63339,
+            "path": "config/fancymenu/assets/evento-2_title.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/evento-2/files/config/fancymenu/assets/evento-2_title.png",
+            "MD5": "fe7c4a9c8592cb0afc58c16334aa4a06"
+          }
+        },
+        {
+          "id": "generated.file:evento-2:config/fancymenu/customizablemenus.txt",
+          "name": "config/fancymenu/customizablemenus.txt",
+          "type": "File",
+          "artifact": {
+            "size": 75,
+            "path": "config/fancymenu/customizablemenus.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/evento-2/files/config/fancymenu/customizablemenus.txt",
+            "MD5": "1940568030d6fb3e065857297862cf99"
+          }
+        },
+        {
+          "id": "generated.file:evento-2:config/fancymenu/customization/evento-2_menu.txt",
+          "name": "config/fancymenu/customization/evento-2_menu.txt",
+          "type": "File",
+          "artifact": {
+            "size": 5811,
+            "path": "config/fancymenu/customization/evento-2_menu.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/evento-2/files/config/fancymenu/customization/evento-2_menu.txt",
+            "MD5": "b497b93ecffd7c4a9f2c1ad2cac62d5f"
+          }
+        },
+        {
+          "id": "generated.file:evento-2:config/fancymenu/options.txt",
+          "name": "config/fancymenu/options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 131,
+            "path": "config/fancymenu/options.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/evento-2/files/config/fancymenu/options.txt",
+            "MD5": "c26af27e48112c17118cf8b79ab4b6a0"
+          }
+        },
+        {
+          "id": "generated.file:evento-2:config/modmenu.json",
+          "name": "config/modmenu.json",
+          "type": "File",
+          "artifact": {
+            "size": 35,
+            "path": "config/modmenu.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/evento-2/files/config/modmenu.json",
+            "MD5": "7078d4f8376dc01d40c4563500f424da"
+          }
+        }
+      ]
     },
     {
       "id": "test",
       "name": "Test",
       "description": "Instancia de pruebas y testeo.",
       "icon": "",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "address": "127.0.0.1:25567",
       "minecraftVersion": "1.20.1",
       "discord": {
@@ -57,34 +475,211 @@
       "autoconnect": false,
       "modules": [
         {
-          "id": "net.minecraftforge:forge:1.20.1-47.2.0",
-          "name": "Minecraft Forge",
-          "type": "ForgeHosted",
+          "id": "net.fabricmc:fabric-loader:0.20.1",
+          "name": "Fabric Loader",
+          "type": "Fabric",
           "artifact": {
-            "size": 0,
-            "MD5": "PEGA_AQUI_EL_MD5_DEL_INSTALLER_O_LOADER",
-            "url": "PEGA_AQUI_LA_URL_DIRECTA_DEL_LOADER"
+            "size": 1988880,
+            "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
           },
-          "subModules": []
+          "subModules": [
+            {
+              "id": "fabric-loader-0.20.1-1.20.1",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2922,
+                "MD5": "db2c01b8ff60ac4d001cc362c7f90306",
+                "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/fabric/fabric-loader-0.20.1-1.20.1.json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.10.1",
+              "name": "org.ow2.asm:asm:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 126151,
+                "MD5": "9cb72080438acf27f2607002e1444a7b",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.10.1",
+              "name": "org.ow2.asm:asm-analysis:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 35140,
+                "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.10.1",
+              "name": "org.ow2.asm:asm-commons:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 74840,
+                "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.10.1",
+              "name": "org.ow2.asm:asm-tree:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 51958,
+                "MD5": "62541e1dc62331408ef31317555bf4fa",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.10.1",
+              "name": "org.ow2.asm:asm-util:9.10.1",
+              "type": "Library",
+              "artifact": {
+                "size": 95628,
+                "MD5": "d0892ecb209867805e7d2418e5dc6c42",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+              "name": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+              "type": "Library",
+              "artifact": {
+                "size": 1551593,
+                "MD5": "5fd69fb11801c52d88a854ffe05eb839",
+                "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:intermediary:1.20.1",
+              "name": "net.fabricmc:intermediary:1.20.1",
+              "type": "Library",
+              "artifact": {
+                "size": 573365,
+                "MD5": "3f4768ac751cac3418266d1d7aa15f55",
+                "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.20.1/intermediary-1.20.1.jar"
+              }
+            }
+          ]
         },
         {
-          "id": "generated.forgemod:test:jei-1.20.1-forge-15.75.0.244@jar",
-          "name": "jei-1.20.1-forge-15.75.0.244",
-          "type": "ForgeMod",
+          "id": "modrinth:fabric-api:0.92.13-1.20.1@jar",
+          "name": "Fabric API",
+          "type": "FabricMod",
           "artifact": {
-            "size": 6629966,
-            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/test/forgemods/required/jei-1.20.1-forge-15.75.0.244.jar",
-            "MD5": "7b1b10f8ab7f4a178d39c70c55b58a59"
+            "size": 2137259,
+            "MD5": "3ec40966ad484e0861bd3ed95f0c1546",
+            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/yrEIcolH/fabric-api-0.92.13%2B1.20.1.jar"
           }
         },
         {
-          "id": "generated.forgemod:test:mezz_config-1.20.1-forge-0.7.4@jar",
-          "name": "mezz_config-1.20.1-forge-0.7.4",
-          "type": "ForgeMod",
+          "id": "modrinth:konkrete:1.8.1-1.20.1-fabric@jar",
+          "name": "Konkrete",
+          "type": "FabricMod",
           "artifact": {
-            "size": 386919,
-            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/test/forgemods/required/mezz_config-1.20.1-forge-0.7.4.jar",
-            "MD5": "27cee3ad2e2cda3b46c170a390a321eb"
+            "size": 892067,
+            "MD5": "a816ca0f5272f0e60c745f7fe6bef1d6",
+            "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/RlBGFlWp/konkrete_fabric_1.8.1_MC_1.20.1.jar"
+          }
+        },
+        {
+          "id": "modrinth:melody:1.0.4-1.20.1-1.20.4-fabric@jar",
+          "name": "Melody",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 39696,
+            "MD5": "8095b46d324586b3cf3d2f5bffe8b417",
+            "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/2o0oW8Yv/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar"
+          }
+        },
+        {
+          "id": "modrinth:fancymenu:3.11.2-1.20.1-fabric@jar",
+          "name": "FancyMenu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 38546684,
+            "MD5": "cc48497f49021280833ccffd1095092f",
+            "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/LbbGylPd/fancymenu_fabric_3.11.2_MC_1.20.1.jar"
+          }
+        },
+        {
+          "id": "modrinth:modmenu:7.2.2@jar",
+          "name": "Mod Menu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 721366,
+            "MD5": "2629511a2d3b141d9f2a24dc9685637e",
+            "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/lEkperf6/modmenu-7.2.2.jar"
+          }
+        },
+        {
+          "id": "generated.file:test:config/fancymenu/assets/test_bg.png",
+          "name": "config/fancymenu/assets/test_bg.png",
+          "type": "File",
+          "artifact": {
+            "size": 64016,
+            "path": "config/fancymenu/assets/test_bg.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/test/files/config/fancymenu/assets/test_bg.png",
+            "MD5": "a8c14e8c1b2db1e62882f305b9ca5cd0"
+          }
+        },
+        {
+          "id": "generated.file:test:config/fancymenu/assets/test_title.png",
+          "name": "config/fancymenu/assets/test_title.png",
+          "type": "File",
+          "artifact": {
+            "size": 35948,
+            "path": "config/fancymenu/assets/test_title.png",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/test/files/config/fancymenu/assets/test_title.png",
+            "MD5": "922c71450ed6c28cc7fd817733f3db26"
+          }
+        },
+        {
+          "id": "generated.file:test:config/fancymenu/customizablemenus.txt",
+          "name": "config/fancymenu/customizablemenus.txt",
+          "type": "File",
+          "artifact": {
+            "size": 75,
+            "path": "config/fancymenu/customizablemenus.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/test/files/config/fancymenu/customizablemenus.txt",
+            "MD5": "1940568030d6fb3e065857297862cf99"
+          }
+        },
+        {
+          "id": "generated.file:test:config/fancymenu/customization/test_menu.txt",
+          "name": "config/fancymenu/customization/test_menu.txt",
+          "type": "File",
+          "artifact": {
+            "size": 5986,
+            "path": "config/fancymenu/customization/test_menu.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/test/files/config/fancymenu/customization/test_menu.txt",
+            "MD5": "cc756d0b362b245d91f3672405657fd8"
+          }
+        },
+        {
+          "id": "generated.file:test:config/fancymenu/options.txt",
+          "name": "config/fancymenu/options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 131,
+            "path": "config/fancymenu/options.txt",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/test/files/config/fancymenu/options.txt",
+            "MD5": "c26af27e48112c17118cf8b79ab4b6a0"
+          }
+        },
+        {
+          "id": "generated.file:test:config/modmenu.json",
+          "name": "config/modmenu.json",
+          "type": "File",
+          "artifact": {
+            "size": 35,
+            "path": "config/modmenu.json",
+            "url": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/servers/test/files/config/modmenu.json",
+            "MD5": "7078d4f8376dc01d40c4563500f424da"
           }
         }
       ]

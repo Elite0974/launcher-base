@@ -10,4 +10,5 @@
 !/dist/news.json
 !/dist/actualizar-dist.js
 !/dist/servers/
+!/dist/fabric/
 /release/

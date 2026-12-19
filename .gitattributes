@@ -1,0 +1,3 @@
+# Served raw by GitHub and checked by MD5: never convert line endings
+dist/servers/** -text
+dist/fabric/** -text

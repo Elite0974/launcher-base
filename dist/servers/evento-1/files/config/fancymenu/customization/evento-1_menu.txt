@@ -1,0 +1,237 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1700000000000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 1
+}
+
+menu_background {
+  instance_identifier = evento-1_bg
+  background_type = image
+  image_path = [source:local]/config/fancymenu/assets/evento-1_bg.png
+}
+
+element {
+  element_type = shape
+  instance_identifier = evento-1_shape0
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 160
+  height = %guiheight%
+  color = #120B07C8
+  corner_radius_top_left = 0
+  corner_radius_top_right = 0
+  corner_radius_bottom_right = 0
+  corner_radius_bottom_left = 0
+}
+
+element {
+  element_type = shape
+  instance_identifier = evento-1_shape1
+  anchor_point = top-left
+  x = 160
+  y = 0
+  width = 2
+  height = %guiheight%
+  color = #E0A030FF
+  corner_radius_top_left = 0
+  corner_radius_top_right = 0
+  corner_radius_bottom_right = 0
+  corner_radius_bottom_left = 0
+}
+
+element {
+  element_type = image
+  instance_identifier = evento-1_title
+  anchor_point = top-left
+  x = 5
+  y = 22
+  width = 150
+  height = 38
+  source = [source:local]/config/fancymenu/assets/evento-1_title.png
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = evento-1_btn0
+  anchor_point = mid-left
+  x = 15
+  y = -36
+  width = 130
+  height = 20
+  label = ⚔ ENTRAR AL EVENTO
+  button_element_executable_block_identifier = evento-1_block0
+  [executable_action_instance:evento-1_action0][action_type:joinserver] = 127.0.0.1:25565
+  [executable_block:evento-1_block0][type:generic] = [executables:evento-1_action0;]
+  navigatable = true
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = evento-1_btn1
+  anchor_point = mid-left
+  x = 15
+  y = -12
+  width = 130
+  height = 20
+  label = Un jugador
+  button_element_executable_block_identifier = evento-1_block1
+  [executable_action_instance:evento-1_action1][action_type:opengui] = select_world_screen
+  [executable_block:evento-1_block1][type:generic] = [executables:evento-1_action1;]
+  navigatable = true
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = evento-1_btn2
+  anchor_point = mid-left
+  x = 15
+  y = 12
+  width = 130
+  height = 20
+  label = Opciones
+  button_element_executable_block_identifier = evento-1_block2
+  [executable_action_instance:evento-1_action2][action_type:opengui] = options_screen
+  [executable_block:evento-1_block2][type:generic] = [executables:evento-1_action2;]
+  navigatable = true
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = evento-1_btn3
+  anchor_point = mid-left
+  x = 15
+  y = 36
+  width = 130
+  height = 20
+  label = Mods
+  button_element_executable_block_identifier = evento-1_block3
+  [executable_action_instance:evento-1_action3][action_type:opengui] = com.terraformersmc.modmenu.gui.ModsScreen
+  [executable_block:evento-1_block3][type:generic] = [executables:evento-1_action3;]
+  navigatable = true
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = evento-1_btn4
+  anchor_point = mid-left
+  x = 15
+  y = 60
+  width = 63
+  height = 20
+  label = Discord
+  button_element_executable_block_identifier = evento-1_block4
+  [executable_action_instance:evento-1_action4][action_type:openlink] = https://discord.gg/ee9wczxFyJ
+  [executable_block:evento-1_block4][type:generic] = [executables:evento-1_action4;]
+  navigatable = true
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = evento-1_btn5
+  anchor_point = mid-left
+  x = 82
+  y = 60
+  width = 63
+  height = 20
+  label = YouTube
+  button_element_executable_block_identifier = evento-1_block5
+  [executable_action_instance:evento-1_action5][action_type:openlink] = https://www.youtube.com/@Elite-0974
+  [executable_block:evento-1_block5][type:generic] = [executables:evento-1_action5;]
+  navigatable = true
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = evento-1_btn6
+  anchor_point = mid-left
+  x = 15
+  y = 84
+  width = 130
+  height = 20
+  label = Salir
+  button_element_executable_block_identifier = evento-1_block6
+  [executable_action_instance:evento-1_action6][action_type:quitgame] = 
+  [executable_block:evento-1_block6][type:generic] = [executables:evento-1_action6;]
+  navigatable = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  button_identifier = mc_titlescreen_singleplayer_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  button_identifier = mc_titlescreen_multiplayer_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  button_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  button_identifier = mc_titlescreen_options_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  button_identifier = mc_titlescreen_quit_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  button_identifier = mc_titlescreen_language_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  button_identifier = mc_titlescreen_accessibility_button
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_logo
+  instance_identifier = deep:title_screen_logo
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_splash
+  instance_identifier = deep:title_screen_splash
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_branding
+  instance_identifier = deep:title_screen_branding
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_realms_notification
+  instance_identifier = deep:title_screen_realms_notification
+  is_hidden = true
+}
