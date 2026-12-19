@@ -8,13 +8,20 @@ asar: true
 compression: 'maximum'
 
 directories:
-  output: release
+  buildResources: 'build'
+  output: 'release'
+
+# Downloads and auto-updates are served from the public download repository
+publish:
+  provider: github
+  owner: Elite0974
+  repo: web74
 
 asarUnpack:
   - 'app/assets/images/backgrounds/*.mp4'
 
 files:
-  - '!{dist,release,.gitignore,.vscode,docs,dev-app-update.yml,.nvmrc,eslint.config.mjs}'
+  - '!{dist,release,.claude,.github,.gitattributes,*.log,.gitignore,.vscode,docs,dev-app-update.yml,.nvmrc,eslint.config.mjs}'
 
 extraResources:
   - 'libraries'
@@ -50,8 +57,3 @@ linux:
   synopsis: 'Modded Minecraft Launcher'
   description: 'Custom launcher which allows users to join modded servers. All mods, configurations, and updates are handled automatically.'
   category: 'Game'
-
-
-directories:
-  buildResources: 'build'
-  output: 'dist'
