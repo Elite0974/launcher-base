@@ -1,0 +1,11 @@
+# Textos propios de cada launcher (opcional).
+#
+# Este archivo se carga al final y pisa cualquier texto de en_US.toml / es_ES.toml.
+# El nombre, los enlaces y las URLs NO van aca: se editan en branding.json.
+#
+# Ejemplo: cambiar el texto de bienvenida
+#
+# [ejs.welcome]
+# welcomeHeader = "BIENVENIDO A MI SERVIDOR"
+# welcomeDescription = "Descripcion del servidor..."
+# welcomeDescCTA = "Estas a pocos clics de jugar."

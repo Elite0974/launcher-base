@@ -1,0 +1,43 @@
+<div id="loginContainer" style="display: none;">
+    <div id="loginCancelContainer" style="display: none;">
+        <button id="loginCancelButton">
+            <div id="loginCancelIcon">X</div>
+            <span id="loginCancelText"><%- lang('login.loginCancelText') %></span>
+        </button>
+    </div>
+    <div id="loginContent">
+        <form id="loginForm">
+            <img id="loginImageSeal" src="assets/images/SealCircle.png"/>
+            <span id="loginSubheader"><%- lang('login.loginSubheader') %></span>
+            <div class="loginFieldContainer">
+                <span class="loginErrorSpan" id="loginEmailError"><%- lang('login.loginEmailError') %></span>
+                <input id="loginUsername" class="loginField" type="text" maxlength="16" placeholder="<%- lang('login.loginUsernamePlaceholder') %>"/>
+            </div>
+            <div id="loginSkinBox">
+                <img id="loginSkinPreview" alt="" style="display: none;"/>
+                <div id="loginSkinInfo">
+                    <button type="button" id="loginSkinButton"><%- lang('login.loginSkinButton') %></button>
+                    <span id="loginSkinName"><%- lang('login.loginSkinNone') %></span>
+                </div>
+            </div>
+            <button id="loginButton" disabled>
+                <div id="loginButtonContent">
+                    <%- lang('login.loginButtonText') %>
+                    <svg id="loginSVG" viewBox="0 0 24.87 13.97">
+                        <defs>
+                            <style>.arrowLine{fill:none;stroke:#FFF;stroke-width:2px;transition: 0.25s ease;}</style>
+                        </defs>
+                        <polyline class="arrowLine" points="0.71 13.26 12.56 1.41 24.16 13.02"/>
+                    </svg>
+                    <div class="circle-loader">
+                        <div class="checkmark draw"></div>
+                    </div>
+                </div>
+            </button>
+            <div id="loginDisclaimer">
+                <p class="loginDisclaimerText"><%- lang('login.loginDisclaimer', { appName: lang('app.title') }) %></p>
+            </div>
+        </form>
+    </div>
+    <script src="./assets/js/scripts/login.js"></script>
+</div>

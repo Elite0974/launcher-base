@@ -1,0 +1,26 @@
+{
+    "name": "Launcher 74",
+    "id": "launcher74",
+    "author": "Elite0974",
+    "description": "Launcher de Minecraft personalizado.",
+    "dataFolder": ".launcher74",
+    "backgroundVideo": "assets/images/backgrounds/1.mp4",
+
+    "repository": "Elite0974/launcher-base",
+    "distributionUrl": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/distribution.json",
+    "newsUrl": "https://api.github.com/repos/Elite0974/launcher-base/contents/dist/news.json?ref=main",
+
+    "links": {
+        "x": "https://x.com/Elite0974",
+        "instagram": "https://www.instagram.com/elite0974/",
+        "youtube": "https://www.youtube.com/@Elite-0974",
+        "discord": "https://discord.gg/ee9wczxFyJ"
+    },
+
+    "microsoftClientId": "1ce6e35a-126f-48fd-97fb-54d143ac6d45",
+
+    "features": {
+        "microsoftAccounts": true,
+        "offlineAccounts": true
+    }
+}

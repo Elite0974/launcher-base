@@ -1,0 +1,315 @@
+[ejs.landing]
+updateAvailableTooltip = "Actualización disponible"
+usernamePlaceholder = "Usuario"
+usernameEditButton = "Editar"
+settingsTooltip = "Ajustes"
+newsButton = "NOTICIAS"
+exitButton = "SALIR"
+launchButton = "JUGAR"
+launchButtonPlaceholder = "&#8226; Ningún servidor seleccionado"
+launchDetails = "Por favor, espera..."
+newsNavigationStatus = "{currentPage} de {totalPages}"
+newsErrorLoadSpan = "Buscando noticias..."
+newsErrorFailedSpan = "Error al cargar noticias"
+newsErrorRetryButton = "Reintentar"
+newsErrorNoneSpan = "Sin noticias"
+
+[ejs.login]
+loginCancelText = "Cancelar"
+loginSubheader = "INICIAR SESIÓN CON CUENTA NO PREMIUM"
+loginEmailError = "* Valor inválido"
+loginUsernamePlaceholder = "NOMBRE DE USUARIO"
+loginButtonText = "INICIAR SESIÓN"
+loginSkinButton = "Elegir skin"
+loginSkinNone = "Sin skin seleccionada"
+loginDisclaimer = "{appName} no está afiliado a Mojang AB. Las cuentas no premium solo pueden entrar a servidores que las permitan."
+
+[ejs.loginOptions]
+loginOptionsTitle = "Opciones de inicio de sesión"
+loginWithMicrosoft = "Iniciar sesión con Microsoft"
+cancelButton = "Cancelar"
+loginWithOffline = "Cuenta No Premium"
+
+[ejs.overlay]
+serverSelectHeader = "Servidores disponibles"
+serverSelectConfirm = "Seleccionar"
+serverSelectCancel = "Cancelar"
+accountSelectHeader = "Seleccionar una cuenta"
+accountSelectConfirm = "Seleccionar"
+accountSelectCancel = "Cancelar"
+
+[ejs.settings]
+navHeaderText = "Ajustes"
+navAccount = "Cuenta"
+navMinecraft = "Minecraft"
+navMods = "Mods"
+navJava = "Java"
+navLauncher = "Launcher"
+navAbout = "Acerca de"
+navUpdates = "Actualizaciones"
+navDone = "Listo"
+tabAccountHeaderText = "Ajustes de cuenta"
+tabAccountHeaderDesc = "Agregá cuentas nuevas o administrá las existentes."
+microsoftAccount = "Microsoft"
+addMicrosoftAccount = "+ Agregar cuenta de Microsoft"
+offlineAccount = "Cuentas no premium"
+addOfflineAccount = "+ Agregar cuenta no premium"
+minecraftTabHeaderText = "Ajustes de Minecraft"
+minecraftTabHeaderDesc = "Opciones relacionadas con el inicio del juego."
+gameResolutionTitle = "Resolución del juego"
+launchFullscreenTitle = "Iniciar en pantalla completa."
+autoConnectTitle = "Conectarse automáticamente al servidor al iniciar."
+launchDetachedTitle = "Separar el proceso del juego del launcher."
+launchDetachedDesc = "Si el juego no está separado, cerrar el launcher también cerrará el juego."
+tabModsHeaderText = "Ajustes de mods"
+tabModsHeaderDesc = "Activá o desactivá mods."
+switchServerButton = "Cambiar"
+requiredMods = "Mods obligatorios"
+optionalMods = "Mods opcionales"
+dropinMods = "Mods manuales (Drop-in)"
+addMods = "Agregar mods"
+dropinRefreshNote = "(F5 para actualizar)"
+shaderpacks = "Shaderpacks"
+shaderpackDesc = "Activá o desactivá shaders. Tené en cuenta que solo rendirán bien en equipos potentes. Podés agregar packs personalizados acá."
+selectShaderpack = "Seleccionar shaderpack"
+tabJavaHeaderText = "Ajustes de Java"
+tabJavaHeaderDesc = "Administrá la configuración de Java (avanzado)."
+memoryTitle = "Memoria"
+maxRAM = "RAM máxima"
+minRAM = "RAM mínima"
+memoryDesc = "El mínimo de RAM recomendado es de 3 gigabytes. Poner el mínimo y el máximo iguales puede reducir tirones."
+memoryTotalTitle = "Total"
+memoryAvailableTitle = "Disponible"
+javaExecutableTitle = "Ejecutable de Java"
+javaExecSelDialogTitle = "Seleccionar ejecutable de Java"
+javaExecSelButtonText = "Elegir archivo"
+javaExecDesc = "El ejecutable de Java se valida antes de iniciar el juego."
+javaPathDesc = "La ruta debe terminar en <strong>{pathSuffix}</strong>."
+jvmOptsTitle = "Opciones adicionales de JVM"
+jvmOptsDesc = "Opciones que se pasan a la JVM al ejecutar. No incluyas <em>-Xms</em> ni <em>-Xmx</em>."
+launcherTabHeaderText = "Ajustes del launcher"
+launcherTabHeaderDesc = "Opciones relacionadas con el propio launcher."
+allowPrereleaseTitle = "Permitir actualizaciones preliminares."
+allowPrereleaseDesc = "Las versiones preliminares incluyen funciones nuevas que pueden no estar del todo probadas o integradas.<br>Esto siempre estará activo si usás una versión preliminar."
+dataDirectoryTitle = "Directorio de datos"
+selectDataDirectory = "Seleccionar directorio de datos"
+chooseFolder = "Elegir carpeta"
+dataDirectoryDesc = "Todos los archivos del juego y las instalaciones locales de Java se guardarán en el directorio de datos.<br>Las capturas y mundos guardados se almacenan en la carpeta de instancia del servidor correspondiente."
+aboutTabHeaderText = "Acerca de"
+aboutTabHeaderDesc = "Consultá información y notas de la versión actual."
+aboutTitle = "{appName}"
+stableRelease = "Versión estable"
+versionText = "Versión "
+sourceGithub = "Código (GitHub)"
+support = "Soporte"
+devToolsConsole = "Consola DevTools"
+releaseNotes = "Notas de la versión"
+changelog = "Cambios"
+noReleaseNotes = "Sin notas de versión"
+viewReleaseNotes = "Ver notas de versión en GitHub"
+launcherUpdatesHeaderText = "Actualizaciones del launcher"
+launcherUpdatesHeaderDesc = "Descargá, instalá y revisá actualizaciones del launcher."
+checkForUpdates = "Buscar actualizaciones"
+whatsNew = "Novedades"
+updateReleaseNotes = "Notas de actualización"
+
+[ejs.waiting]
+waitingText = "Esperando a Microsoft..."
+
+[ejs.welcome]
+welcomeHeader = "BIENVENIDO A LAUNCHER 74"
+welcomeDescription = "Plantilla base personalizada de Launcher 74 lista para configurar tus servidores, mods y eventos."
+welcomeDescCTA = "Estás a un paso de empezar."
+continueButton = "CONTINUAR"
+
+[js.discord]
+waiting = "Esperando al cliente..."
+state = "Servidor: {shortId}"
+
+[js.index]
+microsoftLoginTitle = "Iniciar sesión con Microsoft"
+microsoftLogoutTitle = "Cerrar sesión de Microsoft"
+
+[js.skin]
+none = "Sin skin seleccionada"
+changeButton = "Cambiar skin"
+dialogTitle = "Elegí tu skin (PNG, 64x64)"
+pngFilter = "Imagen PNG"
+invalidTitle = "Skin inválida"
+okButton = "Aceptar"
+
+[js.skin.error]
+unreadable = "No se pudo leer el archivo."
+tooLarge = "El archivo es demasiado grande (máx. 1 MB)."
+notPng = "El archivo no es una imagen PNG válida."
+badSize = "La skin debe ser un PNG de 64x64 píxeles."
+
+[js.login]
+login = "INICIAR SESIÓN"
+loggingIn = "INICIANDO SESIÓN"
+success = "ÉXITO"
+tryAgain = "Reintentar"
+
+[js.login.error]
+invalidValue = "* Valor inválido"
+requiredValue = "* Obligatorio"
+
+[js.login.error.unknown]
+title = "Error desconocido al iniciar sesión"
+desc = "Ocurrió un error desconocido. Revisá la consola para más detalles."
+
+[js.landing.launch]
+pleaseWait = "Por favor, espera..."
+failureTitle = "Error al iniciar"
+failureText = "Revisá la consola (CTRL + Shift + i) para más detalles."
+okay = "Aceptar"
+
+[js.landing.selectedAccount]
+noAccountSelected = "Ninguna cuenta seleccionada"
+
+[js.landing.selectedServer]
+noSelection = "Ningún servidor seleccionado"
+loading = "Cargando..."
+
+[js.landing.systemScan]
+checking = "Revisando información del sistema..."
+noCompatibleJava = "No se encontró una instalación<br>compatible de Java"
+installJavaMessage = "Para iniciar Minecraft, necesitás una instalación de 64 bits de Java {major}. ¿Querés que instalemos una copia?"
+installJava = "Instalar Java"
+installJavaManually = "Instalar manualmente"
+javaDownloadPrepare = "Preparando descarga de Java..."
+javaDownloadFailureTitle = "Error al descargar Java"
+javaDownloadFailureText = "Revisá la consola (CTRL + Shift + i) para más detalles."
+javaRequired = "Se requiere Java<br>para iniciar"
+javaRequiredMessage = 'Se requiere una instalación x64 válida de Java {major} para iniciar.<br><br>Consultá la <a href="https://adoptium.net/temurin/releases/">Guía de Java</a> para instalarlo manualmente.'
+javaRequiredDismiss = "Entendido"
+javaRequiredCancel = "Volver"
+
+[js.landing.downloadJava]
+findJdkFailure = "No se pudo encontrar una distribución de OpenJDK."
+javaDownloadCorruptedError = "El JDK descargado tiene un hash incorrecto; el archivo puede estar dañado."
+extractingJava = "Extrayendo Java"
+javaInstalled = "¡Java instalado!"
+
+[js.landing.dlAsync]
+loadingServerInfo = "Cargando información del servidor..."
+fatalError = "Error fatal"
+unableToLoadDistributionIndex = "No se pudo cargar una copia del índice de distribución. Revisá la consola (CTRL + Shift + i) para más detalles."
+pleaseWait = "Por favor, espera..."
+errorDuringLaunchTitle = "Error al iniciar"
+seeConsoleForDetails = "Revisá la consola (CTRL + Shift + i) para más detalles."
+validatingFileIntegrity = "Validando integridad de archivos..."
+errorDuringFileVerificationTitle = "Error al verificar archivos"
+downloadingFiles = "Descargando archivos..."
+errorDuringFileDownloadTitle = "Error al descargar archivos"
+preparingToLaunch = "Preparando el inicio..."
+launchingGame = "Iniciando juego..."
+launchWrapperNotDownloaded = "El archivo principal, LaunchWrapper, no se descargó correctamente. Por ello, el juego no puede iniciarse.<br><br>Para solucionarlo, desactivá temporalmente tu antivirus y volvé a iniciar el juego.<br><br>Si tenés tiempo, avisá en <a href=\"https://github.com/Elite0974/Launcher74/issues\">issues</a> qué antivirus usás."
+doneEnjoyServer = "¡Listo! ¡Disfrutá del servidor!"
+checkConsoleForDetails = "Revisá la consola (CTRL + Shift + i) para más detalles."
+
+[js.landing.news]
+checking = "Buscando noticias"
+
+[js.landing.discord]
+loading = "Cargando juego..."
+joining = "¡Entrando a jugar en Launcher 74!"
+joined = "¡Jugando en Launcher 74!"
+
+[js.overlay]
+dismiss = "Cerrar"
+
+[js.settings.fileSelectors]
+executables = "Ejecutables"
+allFiles = "Todos los archivos"
+
+[js.settings.mstfLogin]
+errorTitle = "Algo salió mal"
+errorMessage = "Falló la autenticación con Microsoft. Intentá de nuevo."
+okButton = "Aceptar"
+
+[js.settings.mstfLogout]
+errorTitle = "Algo salió mal"
+errorMessage = "Falló el cierre de sesión de Microsoft. Intentá de nuevo."
+okButton = "Aceptar"
+
+[js.settings.authAccountSelect]
+selectButton = "Seleccionar cuenta"
+selectedButton = "Cuenta seleccionada &#10004;"
+
+[js.settings.authAccountLogout]
+lastAccountWarningTitle = "Aviso<br>Esta es tu última cuenta"
+lastAccountWarningMessage = "Para usar el launcher tenés que haber iniciado sesión en al menos una cuenta. Vas a tener que iniciar sesión de nuevo después.<br><br>¿Seguro que querés cerrar sesión?"
+confirmButton = "Estoy seguro"
+cancelButton = "Cancelar"
+
+[js.settings.authAccountPopulate]
+username = "Usuario"
+uuid = "UUID"
+selectAccount = "Seleccionar cuenta"
+selectedAccount = "Cuenta seleccionada ✓"
+logout = "Cerrar sesión"
+
+[js.settings.dropinMods]
+removeButton = "Quitar"
+deleteFailedTitle = "Error al eliminar<br>el mod {fullName}"
+deleteFailedMessage = "Asegurate de que el archivo no esté en uso e intentá de nuevo."
+failedToggleTitle = "Error al cambiar<br>uno o más mods"
+okButton = "Aceptar"
+
+[js.settings.serverListing]
+mainServer = "Servidor principal"
+
+[js.settings.java]
+selectedJava = "Seleccionado: Java {version} ({vendor})"
+invalidSelection = "Selección inválida"
+requiresJava = "Requiere Java {major} x64."
+availableOptions = "Opciones disponibles para Java {major} (HotSpot VM)"
+
+[js.settings.about]
+preReleaseTitle = "Preliminar"
+stableReleaseTitle = "Estable"
+releaseNotesFailed = "No se pudieron cargar las notas de la versión."
+
+[js.settings.updates]
+newReleaseTitle = "Nueva versión disponible"
+newPreReleaseTitle = "Nueva versión preliminar disponible"
+downloadingButton = "Descargando..."
+downloadButton = 'Descargar desde GitHub<span style="font-size: 10px;color: gray;text-shadow: none !important;">Cerrá el launcher y ejecutá el instalador para actualizar.</span>'
+latestVersionTitle = "Tenés la última versión"
+checkForUpdatesButton = "Buscar actualizaciones"
+checkingForUpdatesButton = "Buscando actualizaciones..."
+
+[js.settings.msftLogin]
+errorTitle = "Error al iniciar con Microsoft"
+errorMessage = "No pudimos autenticar tu cuenta de Microsoft. Intentá de nuevo."
+okButton = "Aceptar"
+
+[js.uibinder.startup]
+fatalErrorTitle = "Error fatal: No se pudo cargar el índice de distribución"
+fatalErrorMessage = "No se pudo establecer conexión con nuestros servidores para descargar el índice de distribución. No hay copias locales disponibles.<br><br>El índice de distribución es un archivo esencial con la información más reciente del servidor. El launcher no puede iniciar sin él. Revisá tu conexión a internet y volvé a abrir la aplicación."
+closeButton = "Cerrar"
+
+[js.uibinder.validateAccount]
+failedMessageTitle = "Error al actualizar sesión"
+failedMessage = "No pudimos actualizar la sesión de <strong>{account}</strong>. Seleccioná otra cuenta o iniciá sesión de nuevo."
+failedMessageSelectAnotherAccount = "No pudimos actualizar la sesión de <strong>{account}</strong>. Iniciá sesión de nuevo."
+loginButton = "Iniciar sesión"
+selectAnotherAccountButton = "Seleccionar otra cuenta"
+
+[js.uicore.autoUpdate]
+checkingForUpdateButton = "Buscando actualizaciones..."
+installNowButton = "Instalar ahora"
+checkForUpdatesButton = "Buscar actualizaciones"
+
+[js.auth.microsoft.error]
+noProfileTitle = "Error al iniciar sesión:<br>Perfil no configurado"
+noProfileDesc = "Tu cuenta de Microsoft todavía no tiene un perfil de Minecraft configurado. Si compraste el juego hace poco o lo canjeaste con Xbox Game Pass, creá tu perfil en <a href=\"https://minecraft.net/\">Minecraft.net</a>.<br><br>Si todavía no compraste el juego, podés hacerlo en <a href=\"https://minecraft.net/\">Minecraft.net</a>."
+noXboxAccountTitle = "Error al iniciar sesión:<br>Sin cuenta de Xbox"
+noXboxAccountDesc = "Tu cuenta de Microsoft no tiene una cuenta de Xbox asociada."
+xblBannedTitle = "Error al iniciar sesión:<br>Xbox Live no disponible"
+xblBannedDesc = "Tu cuenta de Microsoft pertenece a una región donde Xbox Live no está disponible o está restringido."
+under18Title = "Error al iniciar sesión:<br>Se requiere aprobación parental"
+under18Desc = "Las cuentas de menores de 18 años deben agregarse a un grupo familiar con un adulto."
+unknownTitle = "Error desconocido al iniciar sesión"
+unknownDesc = "Ocurrió un error desconocido. Revisá la consola para más detalles."

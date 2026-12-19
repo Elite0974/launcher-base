@@ -1,0 +1,13 @@
+/node_modules/
+/.vs/
+/.vscode/
+/target/
+/logs/
+# dist/ keeps the distribution (published); installers are built into release/
+/dist/*
+!/dist/distribution.json
+!/dist/distribution.base.json
+!/dist/news.json
+!/dist/actualizar-dist.js
+!/dist/servers/
+/release/
