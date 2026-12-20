@@ -17,6 +17,17 @@ logger.info('Loading..')
 // Load ConfigManager
 ConfigManager.load()
 
+// Versión solo premium: se borran las cuentas no premium que hubiera guardadas.
+if(!require('./branding').features.offlineAccounts){
+    const accounts = ConfigManager.getAuthAccounts()
+    const offline = Object.keys(accounts).filter(uuid => accounts[uuid].accessToken === 'offline-token')
+    if(offline.length > 0){
+        offline.forEach(uuid => ConfigManager.removeAuthAccount(uuid))
+        ConfigManager.save()
+        logger.info(`Removed ${offline.length} offline account(s): offline accounts are disabled.`)
+    }
+}
+
 // Yuck!
 // TODO Fix this
 DistroAPI['commonDir'] = ConfigManager.getCommonDirectory()

@@ -82,6 +82,12 @@ function keepOnlyAccount(uuid){
  * @returns {Promise.<Object>} Promise which resolves the stored account object.
  */
 exports.addOfflineAccount = async function(username) {
+    if (!require('./branding').features.offlineAccounts) {
+        return Promise.reject({
+            title: 'No disponible',
+            desc: 'Este launcher solo admite cuentas premium.'
+        })
+    }
     const cleanName = String(username || '').trim()
     if (!validUsername.test(cleanName)) {
         return Promise.reject({
