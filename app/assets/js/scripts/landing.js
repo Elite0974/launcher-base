@@ -773,7 +773,8 @@ function escapeNewsHtml(str){
 }
 
 function openDiscordLink(url){
-    const targetUrl = url && url !== '#'
+    // Solo enlaces web: la dirección viene de las noticias.
+    const targetUrl = /^https:\/\//i.test(url || '')
         ? url
         : 'https://discord.com/channels/1582465025048584252'
     shell.openExternal(targetUrl)

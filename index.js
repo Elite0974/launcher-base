@@ -362,6 +362,15 @@ function registerMediaProtocol(){
     })
 }
 
+// La ventana principal tiene acceso a Node: nunca debe cargar ni abrir páginas externas.
+// (Las ventanas de inicio de sesión de Microsoft van aparte y no se tocan.)
+app.on('web-contents-created', (_, contents) => {
+    contents.on('will-navigate', (event, url) => {
+        if(win && contents === win.webContents && !url.startsWith('file://')) event.preventDefault()
+    })
+    contents.setWindowOpenHandler(() => ({ action: 'deny' }))
+})
+
 app.on('ready', registerMediaProtocol)
 app.on('ready', createWindow)
 app.on('ready', createMenu)
