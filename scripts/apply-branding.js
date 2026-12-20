@@ -12,6 +12,14 @@ const b = JSON.parse(fs.readFileSync(path.join(root, 'branding.json'), 'utf8'))
 const [owner, repo] = b.repository.split('/')
 const repoUrl = `https://github.com/${b.repository}`
 
+// De acá se descargan las actualizaciones. Si falta, se detiene: un launcher de un
+// cliente nunca tiene que actualizarse con las versiones de otro.
+const [upOwner, upRepo] = String(b.downloadsRepository || '').split('/')
+if(!upOwner || !upRepo){
+    console.error('Falta "downloadsRepository" (usuario/repo) en branding.json.')
+    process.exit(1)
+}
+
 function edit(file, fn){
     const p = path.join(root, file)
     const before = fs.readFileSync(p, 'utf8')
@@ -38,6 +46,8 @@ edit('package.json', (s) => {
 })
 
 edit('electron-builder.yml', (s) => s
+    .replace(/^(publish:[\s\S]*?\n\s+owner: )\S+/m, `$1${upOwner}`)
+    .replace(/^(publish:[\s\S]*?\n\s+repo: )\S+/m, `$1${upRepo}`)
     .replace(/^appId: .*$/m, `appId: '${b.id}'`)
     .replace(/^productName: .*$/m, `productName: '${b.name}'`)
     .replace(/^copyright: .*$/m, `copyright: 'Copyright © ${new Date().getFullYear()} ${b.author}'`)
@@ -45,5 +55,5 @@ edit('electron-builder.yml', (s) => s
     .replace(/^(\s*vendor: ).*$/m, `$1'${b.author}'`))
 
 edit('dev-app-update.yml', (s) => s
-    .replace(/^owner: .*$/m, `owner: ${owner}`)
-    .replace(/^repo: .*$/m, `repo: ${repo}`))
+    .replace(/^owner: [^\r\n]*/m, `owner: ${upOwner}`)
+    .replace(/^repo: [^\r\n]*/m, `repo: ${upRepo}`))

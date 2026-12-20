@@ -30,7 +30,7 @@ Authenticating with Microsoft is fully supported by Launcher 74.
 
 ## Adding the Entra Client ID to Launcher 74.
 
-In `app/assets/js/ipcconstants.js` you'll find **`AZURE_CLIENT_ID`**. Set it to your application's id.
+Set **`microsoftClientId`** in `branding.json` to your application's id.
 
 Note: Entra Client ID is NOT a secret value and **can** be stored in git. Reference: https://stackoverflow.com/questions/57306964/are-azure-active-directorys-tenantid-and-clientid-considered-secrets
 

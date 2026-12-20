@@ -7,6 +7,7 @@
     "backgroundVideo": "assets/images/backgrounds/1.mp4",
 
     "repository": "Elite0974/launcher-base",
+    "downloadsRepository": "Elite0974/web74",
     "distributionUrl": "https://raw.githubusercontent.com/Elite0974/launcher-base/main/dist/distribution.json",
     "newsUrl": "https://api.github.com/repos/Elite0974/launcher-base/contents/dist/news.json?ref=main",
 

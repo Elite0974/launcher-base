@@ -17,7 +17,8 @@ Basado en [Helios Launcher](https://github.com/dscalzi/HeliosLauncher) (MIT). Ve
    | `author` | Autor / empresa (copyright del instalador) |
    | `dataFolder` | Carpeta de datos en `%APPDATA%` (instancias, descargas, skins) |
    | `backgroundVideo` | Video de fondo en bucle (ruta desde `app/`). Vacío = solo imagen de fondo |
-   | `repository` | `usuario/repo` de GitHub: releases, auto-actualización, issues |
+   | `repository` | `usuario/repo` de GitHub con el código: enlaces e issues |
+   | `downloadsRepository` | `usuario/repo` público con los instaladores: de ahí se actualiza. **Uno distinto por cliente** |
    | `distributionUrl` | URL del `distribution.json` (instancias y mods) |
    | `newsUrl` | URL de las noticias (`news.json`) |
    | `links` | Redes (X, Instagram, YouTube, Discord). Vacío = el ícono no hace nada |
