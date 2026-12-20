@@ -3643,3 +3643,13 @@ input:checked + .toggleSwitchSlider:before {
     z-index: 0;
     pointer-events: none;
 }
+
+/* Desinstalar y aviso de la primera vez */
+.settingsUninstallText { max-width: 520px; line-height: 1.6; color: #ccc; }
+#settingsUninstallButton { margin-top: 15px; padding: 10px 22px; background: none; color: #ff8080; border: 1px solid #ff8080; border-radius: 6px; cursor: pointer; font-weight: bold; }
+#settingsUninstallButton:hover, #settingsUninstallButton:focus-visible { background: rgba(255, 80, 80, 0.2); }
+#settingsTip { position: fixed; z-index: 50; width: 270px; padding: 14px 16px; border-radius: 10px; background: #fff; color: #171614; box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6); text-align: left; -webkit-user-select: none; }
+#settingsTip p { margin: 6px 0 0; font-size: 12px; line-height: 1.5; }
+#settingsTip::after { content: ''; position: absolute; top: 100%; left: var(--arrow, 50%); margin-left: -8px; border: 8px solid transparent; border-top-color: #fff; }
+#settingsTipClose { position: absolute; top: 6px; right: 8px; background: none; border: 0; cursor: pointer; font-size: 14px; color: #171614; }
+#main[overlay] #settingsTabUninstall { opacity: 0; }

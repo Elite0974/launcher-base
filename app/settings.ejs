@@ -11,6 +11,7 @@
                     <button class="settingsNavItem" rSc="settingsTabMods"><%- lang('settings.navMods') %></button>
                     <button class="settingsNavItem" rSc="settingsTabJava"><%- lang('settings.navJava') %></button>
                     <button class="settingsNavItem" rSc="settingsTabLauncher"><%- lang('settings.navLauncher') %></button>
+                    <button class="settingsNavItem" rSc="settingsTabUninstall">Desinstalar</button>
                     <div class="settingsNavSpacer"></div>
                     <button class="settingsNavItem" rSc="settingsTabAbout"><%- lang('settings.navAbout') %></button>
                     <button class="settingsNavItem" rSc="settingsTabUpdate" id="settingsNavUpdate"><%- lang('settings.navUpdates') %></button>
@@ -304,6 +305,14 @@
                 <div class="settingsFileSelDesc"><%- lang('settings.dataDirectoryDesc') %></div>
             </div>
         </div>
+        <div id="settingsTabUninstall" class="settingsTab" style="display: none;">
+            <div class="settingsTabHeader">
+                <span class="settingsTabHeaderText">Desinstalar</span>
+                <span class="settingsTabHeaderDesc">Borra el launcher y todas sus instancias de esta computadora.</span>
+            </div>
+            <p class="settingsUninstallText">Se eliminan el programa, las cuentas guardadas y las instancias con sus mundos, capturas y mods. Vas a ver una confirmación antes de que se borre algo.</p>
+            <button id="settingsUninstallButton">Desinstalar launcher</button>
+        </div>
         <div id="settingsTabAbout" class="settingsTab" style="display: none;">
             <div class="settingsTabHeader">
                 <span class="settingsTabHeaderText"><%- lang('settings.aboutTabHeaderText') %></span>
@@ -386,4 +395,5 @@
         </div>
     </div>
     <script src="./assets/js/scripts/settings.js"></script>
+    <script src="./assets/js/scripts/uninstallui.js"></script>
 </div>
