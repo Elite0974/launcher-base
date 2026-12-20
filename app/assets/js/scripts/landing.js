@@ -161,10 +161,13 @@ function updateSelectedAccount(authUser){
             const avatar = document.getElementById('avatarContainer')
             avatar.style.backgroundImage = `url('https://mc-heads.net/body/${authUser.uuid}/right')`
             avatar.style.imageRendering = ''
-            if(authUser.accessToken === 'offline-token' && SkinManager.getSkinPath(authUser.uuid) != null){
-                // Offline account with a custom skin: show its head.
-                SkinManager.getHeadDataURL(authUser.uuid, 128).then(head => {
-                    if(head){
+            const offline = authUser.accessToken === 'offline-token'
+            if(!offline || SkinManager.getSkinPath(authUser.uuid) != null){
+                // Show the head of the chosen skin (offline) or of the official one (premium).
+                const getHead = offline ? SkinManager.getHeadDataURL : SkinManager.getOfficialHeadDataURL
+                getHead(authUser.uuid, 128).then(head => {
+                    // The account may have changed while the image was loading.
+                    if(head && ConfigManager.getSelectedAccount()?.uuid === authUser.uuid){
                         avatar.style.backgroundImage = `url('${head}')`
                         avatar.style.imageRendering = 'pixelated'
                     }

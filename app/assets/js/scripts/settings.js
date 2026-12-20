@@ -679,9 +679,11 @@ function populateAuthAccounts(){
     settingsCurrentMicrosoftAccounts.innerHTML = microsoftAuthAccountStr
     settingsCurrentOfflineAccounts.innerHTML = offlineAuthAccountStr
 
-    // Show the custom skin head for offline accounts that have one.
-    Array.from(document.querySelectorAll('.settingsAuthAccountImage[data-skin]')).forEach(async (img) => {
-        const head = await SkinManager.getHeadDataURL(img.closest('.settingsAuthAccount').getAttribute('uuid'), 128)
+    // Show the head of the custom skin (offline) or of the official one (premium).
+    Array.from(document.querySelectorAll('.settingsAuthAccountImage')).forEach(async (img) => {
+        const uuid = img.closest('.settingsAuthAccount').getAttribute('uuid')
+        const offline = ConfigManager.getAuthAccount(uuid)?.accessToken === 'offline-token'
+        const head = offline ? await SkinManager.getHeadDataURL(uuid, 128) : await SkinManager.getOfficialHeadDataURL(uuid, 128)
         if(head){
             img.src = head
             img.style.imageRendering = 'pixelated'

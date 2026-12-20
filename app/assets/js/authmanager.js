@@ -62,6 +62,20 @@ function offlineUUID(username) {
 // Functions
 
 /**
+ * Only one session is kept at a time: forget every account except the given one.
+ * Stored skins are left on disk, so signing in again restores them.
+ * 
+ * @param {string} uuid The UUID of the account to keep.
+ */
+function keepOnlyAccount(uuid){
+    for(const other of Object.keys(ConfigManager.getAuthAccounts())){
+        if(other !== uuid){
+            ConfigManager.removeAuthAccount(other)
+        }
+    }
+}
+
+/**
  * Add an offline (No Premium) account with a deterministic offline UUID.
  * 
  * @param {string} username The Minecraft username.
@@ -79,6 +93,7 @@ exports.addOfflineAccount = async function(username) {
     const acc = ConfigManager.addMojangAuthAccount
         ? ConfigManager.addMojangAuthAccount(uuid, 'offline-token', cleanName, cleanName)
         : { uuid, accessToken: 'offline-token', username: cleanName, displayName: cleanName, type: 'mojang' }
+    keepOnlyAccount(acc.uuid)
     ConfigManager.save()
     return acc
 }
@@ -177,6 +192,7 @@ exports.addMicrosoftAccount = async function(authCode) {
         fullAuth.accessToken.refresh_token,
         calculateExpiryDate(now, fullAuth.accessToken.expires_in)
     )
+    keepOnlyAccount(ret.uuid)
     ConfigManager.save()
 
     return ret

@@ -105,6 +105,33 @@ exports.removeSkin = function(uuid){
 }
 
 /**
+ * Draw the face and hat layer of a skin PNG.
+ */
+function renderHead(png, size){
+    return new Promise((resolve) => {
+        const img = new Image()
+        img.onload = () => {
+            const canvas = document.createElement('canvas')
+            canvas.width = size
+            canvas.height = size
+            const ctx = canvas.getContext('2d')
+            ctx.imageSmoothingEnabled = false
+            ctx.drawImage(img, 8, 8, 8, 8, 0, 0, size, size)  // face
+            // Old 64x32 skins often fill the unused hat area with a solid color.
+            const probe = document.createElement('canvas').getContext('2d')
+            probe.drawImage(img, 40, 8, 8, 8, 0, 0, 8, 8)
+            const hasAlpha = probe.getImageData(0, 0, 8, 8).data.some((v, n) => n % 4 === 3 && v < 255)
+            if(img.height === 64 || hasAlpha){
+                ctx.drawImage(img, 40, 8, 8, 8, 0, 0, size, size)
+            }
+            resolve(canvas.toDataURL('image/png'))
+        }
+        img.onerror = () => resolve(null)
+        img.src = 'data:image/png;base64,' + png.toString('base64')
+    })
+}
+
+/**
  * Render the head (face + hat layer) of a stored skin as a PNG data URL.
  * Renderer only (needs canvas).
  *
@@ -117,21 +144,58 @@ exports.getHeadDataURL = function(uuid, size = 128){
     if(!p){
         return Promise.resolve(null)
     }
-    return new Promise((resolve) => {
-        const img = new Image()
-        img.onload = () => {
-            const canvas = document.createElement('canvas')
-            canvas.width = size
-            canvas.height = size
-            const ctx = canvas.getContext('2d')
-            ctx.imageSmoothingEnabled = false
-            ctx.drawImage(img, 8, 8, 8, 8, 0, 0, size, size)   // face
-            ctx.drawImage(img, 40, 8, 8, 8, 0, 0, size, size)  // hat layer
-            resolve(canvas.toDataURL('image/png'))
-        }
-        img.onerror = () => resolve(null)
-        img.src = 'data:image/png;base64,' + fs.readFileSync(p).toString('base64')
+    return renderHead(fs.readFileSync(p), size)
+}
+
+const officialHeads = new Map()
+
+function httpsGet(url){
+    return new Promise((resolve, reject) => {
+        const req = require('https').get(url, { timeout: 8000 }, (res) => {
+            if(res.statusCode !== 200){
+                res.resume()
+                reject(new Error(`HTTP ${res.statusCode}`))
+                return
+            }
+            const chunks = []
+            res.on('data', c => chunks.push(c))
+            res.on('end', () => resolve(Buffer.concat(chunks)))
+        })
+        req.on('timeout', () => req.destroy(new Error('Timeout')))
+        req.on('error', reject)
     })
+}
+
+/**
+ * Head of a premium account, taken from the skin Mojang currently has for it.
+ * Renderer only (needs canvas).
+ *
+ * @param {string} uuid Premium account uuid.
+ * @param {number} size Output size in pixels.
+ * @returns {Promise<string | null>} data URL, or null if it could not be obtained.
+ */
+exports.getOfficialHeadDataURL = async function(uuid, size = 128){
+    const key = `${uuid}:${size}`
+    if(officialHeads.has(key)){
+        return officialHeads.get(key)
+    }
+    try {
+        const profile = JSON.parse(await httpsGet(`https://sessionserver.mojang.com/session/minecraft/profile/${uuid.replace(/-/g, '')}`))
+        const textures = profile.properties.find(p => p.name === 'textures')
+        const skinUrl = JSON.parse(Buffer.from(textures.value, 'base64')).textures.SKIN?.url
+        if(!skinUrl){
+            return null
+        }
+        const png = await httpsGet(skinUrl.replace(/^http:/, 'https:'))
+        const head = await renderHead(png, size)
+        if(head){
+            officialHeads.set(key, head)
+        }
+        return head
+    } catch(err){
+        logger.warn('Unable to get the official skin.', err)
+        return null
+    }
 }
 
 /**
