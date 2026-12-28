@@ -18,10 +18,10 @@
         "discord": "https://discord.gg/ee9wczxFyJ"
     },
 
-    "microsoftClientId": "1ce6e35a-126f-48fd-97fb-54d143ac6d45",
+    "microsoftClientId": "3b11355e-27c3-4c85-a1cc-8f0e4e7e7b54",
 
     "features": {
         "microsoftAccounts": true,
-        "offlineAccounts": false
+        "offlineAccounts": true
     }
 }
